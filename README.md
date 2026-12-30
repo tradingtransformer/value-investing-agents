@@ -94,4 +94,4 @@ Found a mistake, or a project we should add? Please open an issue.
 
 *For education, not financial advice. Investing involves risk, and AI can make mistakes.*
 
-**More from us:** [Vibe trading](https://github.com/tradingtransformer/vibe-trading-guide) · [Trading agents](https://github.com/tradingtransformer/trading-agents-guide) · [Investing benchmark](https://github.com/tradingtransformer/investing-benchmark) · [Trading benchmark](https://github.com/tradingtransformer/trading-benchmark) · [Our blog](https://www.tradingtransformer.com/blog/)
+**More from us:** [Vibe trading](https://github.com/tradingtransformer/vibe-trading-guide) · [Trading agents](https://github.com/tradingtransformer/trading-agents-guide) · [Investing benchmark](https://github.com/tradingtransformer/investing-benchmark) · [Trading benchmark](https://github.com/tradingtransformer/trading-benchmark) · [AI stocks 2027](https://github.com/tradingtransformer/ai-stocks-2027) · [Cybersecurity stocks 2027](https://github.com/tradingtransformer/cybersecurity-stocks-2027) · [Our blog](https://www.tradingtransformer.com/blog/)
